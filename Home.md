@@ -13,6 +13,6 @@ A first stage is made of two Schmidt trigger inverters (IC1A and IC1B) connected
 
 A second stage makes a logical OR between the ones and the zeroes to generate the bit clock. The OR function is implemented with a NAND gate. This works thanks to the De Morgan theorem and thanks to the fact that input signals are complemented:
 NOT(NOT Ones AND Not Zeroes) = Ones OR Zeroes
-***
+
 
 [_insert a picture with oscillogram of ones, zeroes and bit clock signals_]
