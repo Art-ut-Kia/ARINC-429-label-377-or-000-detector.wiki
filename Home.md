@@ -4,7 +4,7 @@ This project was initiated to generate discrete signals from an avionics ARINC 4
 
 ## Hardware description
 The board is 4 square-inches (2.8” x 1.4”). It is made of old fashioned through-hole components like CD4093 Schmidt trigger NAND gates and an NE555 timer.
-![PCB Eagle Design](https://github.com/Art-ut-Kia/8i-8o-arduino-shield/blob/master/Hardware%20%28Eagle%29/8i-8o_arduino_shield.png)
+![PCB Eagle Design](https://github.com/Art-ut-Kia/ARINC-429-label-377-or-000-detector/blob/master/Pictures-for-Wiki/Arinc429_Label_Detector.png)
 
 ## Schematics analysis
 The operation principle is based on various delays and flip-flops.
