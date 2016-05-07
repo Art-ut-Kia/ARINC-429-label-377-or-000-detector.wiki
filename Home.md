@@ -29,7 +29,7 @@ A timer is used to generate positive pulses starting at the begining of each ARI
 ![label mask generation](https://github.com/Art-ut-Kia/ARINC-429-label-377-or-000-detector/blob/master/Pictures-for-Wiki/LabelMask.png)
 
 ### All-ones Label detection
-The core of the label detection is based on an RS (reset/set) flip-flop (signal VM2).
+The core of the label detection is based on an [SR (Set/Reset) flip-flop](https://en.wikipedia.org/wiki/Flip-flop_(electronics)#SR_NAND_latch) (signal VM2).
 This flip-flop is set on the falling edge (i.e. at the begining) of the label mask pulse (VM1).
 It is reset upon the occurence of any zero in the ARINC word (VM3).
 At the end of the label mask pulse (rising edge) a pulse is generated (VM4) if the flip-flop is still high.
