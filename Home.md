@@ -15,5 +15,4 @@ A second stage makes a logical OR between the ones and the zeroes to generate th
 
 **NOT** (**NOT** Ones **AND** **NOT** Zeroes) = Ones **OR** Zeroes
 
-
-[_insert a picture with oscillogram of ones, zeroes and bit clock signals_]
+![A429 receiver and bit clock recovery](https://github.com/Art-ut-Kia/ARINC-429-label-377-or-000-detector/blob/master/Pictures-for-Wiki/ReceiverAndBitClock.png)
