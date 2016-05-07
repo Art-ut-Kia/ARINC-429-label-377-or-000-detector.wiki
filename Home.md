@@ -9,7 +9,7 @@ The board surface is 4 square-inches (2.8” x 1.4”). It is made of old fashio
 ## Schematics analysis
 The operation is based on various Schmidt trigger CMOS gates, on delays and on flip-flops.
 
-### ARINC bus interface and bit clock recovery
+### ARINC bus interface (receiver) and bit clock recovery
 A first stage is made of two Schmidt trigger inverters (IC1A and IC1B) connected to the H and L lines of the ARINC bus through 22k resistors. The bus signals are swinging between -5V and +5V while the Schmidt trigger inverter gates are supplied between +5V and ground. But the clamping diodes at the input of the CD4093 gates associated with the 22k resistors eliminate the negative alternances. The IC1A gate outputs the ones, and the IC1B one outputs the zeroes. Such an ARINC429 receiver is not very performant since its architecture is not differential. Nothing pevents it from common mode voltage. It has proved to work well however.
 
 A second stage makes a logical OR between the ones and the zeroes to generate the bit clock. The OR function is implemented with a NAND gate. This works thanks to the De Morgan theorem and thanks to the fact that input signals are complemented:
@@ -19,3 +19,5 @@ A second stage makes a logical OR between the ones and the zeroes to generate th
 The following plot is the result of a simulation test. The test vector is an ARINC frame of two words. The first one is an alternance of ones and zeroes. The gap between the two words is compliant with the standard (4 bit periods). The second word has the label 377 to be detected.
 One can observe that the first signal (VM1) goes low at each occurence of ones on the bus. VM2 is low for zeroes. And VM3 is the bit clock that exhibits 32 pulses per word:
 ![A429 receiver and bit clock recovery](https://github.com/Art-ut-Kia/ARINC-429-label-377-or-000-detector/blob/master/Pictures-for-Wiki/ReceiverAndBitClock.png)
+
+### Idle state detection (word clock recovery)
