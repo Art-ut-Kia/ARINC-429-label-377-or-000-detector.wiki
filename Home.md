@@ -37,5 +37,5 @@ Hence this VM4 pulse is only generated if all of first 8 bits of an ARINC word a
 ![label detection](https://github.com/Art-ut-Kia/ARINC-429-label-377-or-000-detector/blob/master/Pictures-for-Wiki/Flip-Flop.png)
 
 ### Output pulse generation
-An output negatve pulse of 1ms is desired. This is achieved with a [nand gate monostable](http://www.engineersgarage.com/electronic-circuit/nand-gate-monostable). Since accuracy is not an issue, NAND gates are used:
+An output negatve pulse of 1ms is desired. This is achieved with a monostable. Since accuracy is not an issue, [NAND gates](http://www.engineersgarage.com/electronic-circuit/nand-gate-monostable) are used:
 ![output pulse](https://github.com/Art-ut-Kia/ARINC-429-label-377-or-000-detector/blob/master/Pictures-for-Wiki/OutputPulse.png)
