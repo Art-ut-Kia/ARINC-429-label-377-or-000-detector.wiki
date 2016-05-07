@@ -27,3 +27,7 @@ The following plot uses the same test vector. The monitored signals are the bit 
 ### Label phase mask generation
 A timer is used to generate positive pulses starting at the begining of each ARINC word, with a duration of 8 bit exactly. These pulses constitute the markers of the label phases. The timer is built from an NE555 rather than from NAND gates. This is to guarantee the accuracy of the pulse duration. The capacitor was also selected of NPO ceramic type to ensure temperature stability:
 ![label mask generation](https://github.com/Art-ut-Kia/ARINC-429-label-377-or-000-detector/blob/master/Pictures-for-Wiki/LabelMask.png)
+
+### All-ones Label detection
+![label detection](https://github.com/Art-ut-Kia/ARINC-429-label-377-or-000-detector/blob/master/Pictures-for-Wiki/Flip-Flop.png)
+
