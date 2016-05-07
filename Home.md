@@ -36,3 +36,6 @@ At the end of the label mask pulse (rising edge) a pulse is generated (VM4) if t
 Hence this VM4 pulse is only generated if all of first 8 bits of an ARINC word are ones:
 ![label detection](https://github.com/Art-ut-Kia/ARINC-429-label-377-or-000-detector/blob/master/Pictures-for-Wiki/Flip-Flop.png)
 
+### Output pulse generation
+An output negatve pulse of 1ms is desired. This is achieved with a monostable. Since accuracy is not an issue, NAND gates are used:
+![output pulse](https://github.com/Art-ut-Kia/ARINC-429-label-377-or-000-detector/blob/master/Pictures-for-Wiki/OutputPulse.png)
