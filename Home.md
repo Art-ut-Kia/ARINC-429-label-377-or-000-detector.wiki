@@ -15,5 +15,6 @@ A second stage makes a logical OR between the ones and the zeroes to generate th
 
 **NOT** (**NOT** Ones **AND** **NOT** Zeroes) = Ones **OR** Zeroes
 
-The following simulation test plot is made of a sequence of two ARINC words. The 1st one is made of an alternance of ones and zeroes. The gap between the two words is compliant with the standard (4 bit periods). The second word has the label 377 to be detected: 
+The following plot is the result of a simulation test. The test vector is an ARINC frame of two words. The first one is an alternance of ones and zeroes. The gap between the two words is compliant with the standard (4 bit periods). The second word has the label 377 to be detected.
+One can observe that the first signal (VM1) goes low at each occurence of ones on the bus. VM2 is low for zeroes. And VM3 is the bit clock that exhibits 32 pulses per word:
 ![A429 receiver and bit clock recovery](https://github.com/Art-ut-Kia/ARINC-429-label-377-or-000-detector/blob/master/Pictures-for-Wiki/ReceiverAndBitClock.png)
