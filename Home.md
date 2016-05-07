@@ -10,7 +10,7 @@ The board surface is 4 square-inches (2.8” x 1.4”). It is made of old fashio
 The operation is based on various Schmitt trigger CMOS gates, on delays and on flip-flops.
 
 ### ARINC bus interface (receiver) and bit clock recovery
-A first stage is made of two Schmitt trigger inverters (IC1A and IC1B) connected to the H and L lines of the ARINC bus through 22k resistors. The bus signals are swinging between -5V and +5V while the Schmitt trigger inverter gates are supplied between +5V and ground. But the clamping diodes at the input of the CD4093 gates associated with the 22k resistors eliminate the negative alternances. The IC1A gate outputs the ones, and the IC1B one outputs the zeroes. Such an ARINC429 receiver is not very performant since its architecture is not differential. Nothing pevents it from common mode voltage. It has proved to work well however.
+A first stage is made of two Schmitt trigger inverters (IC1A and IC1B) connected to the H and L lines of the ARINC bus through 22k resistors. The bus signals are swinging between -5V and +5V while the Schmitt trigger inverter gates are supplied between +5V and ground. But the ESD protection diodes at the input of the CD4093 gates associated with the 22k resistors eliminate the negative alternances. The IC1A gate outputs the ones, and the IC1B one outputs the zeroes. Such an ARINC429 receiver is not very performant since its architecture is not differential. Nothing pevents it from common mode voltage. It has proved to work well however.
 
 A second stage makes a logical OR between the ones and the zeroes to generate the bit clock. The OR function is implemented with a NAND gate. This works thanks to the De Morgan theorem and thanks to the fact that input signals are complemented:
 
