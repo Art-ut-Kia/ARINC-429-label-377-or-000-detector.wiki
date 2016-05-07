@@ -1,6 +1,7 @@
 # The ARINC429 label detector wiki!
 
-This electronic circuit is intended to generate discrete signal pulses from an avionics [ARINC 429](https://en.wikipedia.org/wiki/ARINC_429) digital bus without using any microcontroller. The [bare PCB can be ordered to OSHPark](https://oshpark.com/shared_projects/oifCvPF1)
+This electronic circuit is intended to generate discrete signal pulses from an avionics [ARINC 429](https://en.wikipedia.org/wiki/ARINC_429) digital bus without using any microcontroller. The [bare PCB can be ordered to OSHPark](https://oshpark.com/shared_projects/oifCvPF1).
+It generates a 1ms negative pulse at each occurrence of the octal label 377 (all ones). It can also be used to detect label 000 just by swapping H an L input lines.
 
 ## Hardware description
 The board surface is 4 square-inches (2.8” x 1.4”). It is made of old fashioned through-hole components like CD4093 [Schmitt trigger](https://en.wikipedia.org/wiki/Schmitt_trigger) NAND gates and of an [NE555](https://en.wikipedia.org/wiki/555_timer_IC) timer:
