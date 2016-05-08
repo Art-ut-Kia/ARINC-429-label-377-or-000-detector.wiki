@@ -19,7 +19,7 @@ A second stage makes a [logical OR](https://en.wikipedia.org/wiki/OR_gate) betwe
 **NOT** (**NOT** Ones **AND** **NOT** Zeroes) = Ones **OR** Zeroes
 
 The following plot is the result of a simulation test. The test vector is an ARINC frame of two words. The first one is an alternance of ones and zeroes. The gap between the two words is compliant with the standard (4 bit periods). The second word has the label 377 to be detected.
-One can observe that the first signal (VM1) goes low at each occurence of a "one" bit on the bus. VM2 is low for zero's. And VM3 is the bit clock that exhibits 32 pulses per word:
+One can observe that the first signal (VM1) goes low at each occurence of a "one" bit on the bus. VM2 is low for zero's. And VM3 is the bit clock. It exhibits 32 pulses per word as expected:
 ![A429 receiver and bit clock recovery](https://github.com/Art-ut-Kia/ARINC-429-label-377-or-000-detector/blob/master/Pictures-for-Wiki/ReceiverAndBitClock.png)
 
 ### Bus idle state detection (word clock recovery)
