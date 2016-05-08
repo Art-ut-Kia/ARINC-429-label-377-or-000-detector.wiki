@@ -35,7 +35,7 @@ The core of the label detection is based on an [SR (Set/Reset) flip-flop](https:
 This flip-flop is set on the falling edge (i.e. at the begining) of the label mask pulse (VM1).
 It is reset upon the occurence of any zero in the ARINC word (VM3).
 At the end of the label mask pulse (rising edge) a pulse is generated (VM4) if the flip-flop is still high.
-Hence this VM4 pulse only occurs if all of first 8 bits of an ARINC word are ones:
+Hence this VM4 pulse only occurs if all of the first 8 bits of an ARINC word are ones:
 ![label detection](https://github.com/Art-ut-Kia/ARINC-429-label-377-or-000-detector/blob/master/Pictures-for-Wiki/Flip-Flop.png)
 
 ### Output pulse generation
