@@ -1,4 +1,4 @@
-# The ARINC429 label detector wiki!
+# ARINC429 / detector of label 377 or 000
 
 This electronic circuit is intended to generate discrete signal pulses from an avionics [ARINC 429](https://en.wikipedia.org/wiki/ARINC_429) digital bus without using any microcontroller. The [bare PCB can be ordered to OSHPark](https://oshpark.com/shared_projects/oifCvPF1).
 
