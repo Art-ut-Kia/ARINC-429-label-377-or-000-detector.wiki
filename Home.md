@@ -5,7 +5,7 @@ This electronic circuit is intended to generate discrete signal pulses from an a
 The circuit generates a 1ms negative pulse at each occurrence of the octal label 377 (all ones). It can also be used to detect label 000 just by swapping H an L input lines.
 
 ## Hardware description
-The board surface is 4 square-inches (2.8” x 1.4”). It is made of old fashioned through-hole components like CD4093 [Schmitt trigger](https://en.wikipedia.org/wiki/Schmitt_trigger) NAND gates and of an [NE555](https://en.wikipedia.org/wiki/555_timer_IC) timer:
+The board surface is 4 squared-inches (2.8” x 1.4”). It is made of old-fashioned through-hole components like CD4093 [Schmitt trigger](https://en.wikipedia.org/wiki/Schmitt_trigger) NAND gates and of an [NE555](https://en.wikipedia.org/wiki/555_timer_IC) timer:
 ![PCB Eagle Design](https://github.com/Art-ut-Kia/ARINC-429-label-377-or-000-detector/blob/master/Pictures-for-Wiki/Arinc429_Label_Detector.png)
 
 ## Schematics analysis
